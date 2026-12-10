@@ -1,6 +1,1 @@
-{
-  "version": "2.1.6",
-  "windowsUrl": "https://github.com/mohammademon-net/fortisafe-apps/releases/download/v2.1.6/FortiSafe-Apps-Standalone-Windows-Portable.zip",
-  "androidUrl": "https://github.com/mohammademon-net/fortisafe-apps/releases/download/v2.1.6/FortiSafe-Apps-Standalone.apk",
-  "notes": "New: per-video schedule times — each video has its own Schedule checkbox and time picker on Upload, and the Pages list is now right below the videos with Select all. Also: AI Caption (video frames to free Gemini, needs your free key in Settings), unique captions for same-named files, Hide pages (Mir Imran's 14 pages, System Builders Limited) and Alam Vlogs removal. Install v2.1.6 manually one last time if you are still on 2.0.0; after that, updates are automatic."
-}
+{"androidUrl":"https://github.com/mohammademon-net/fortisafe-apps/releases/download/v2.1.7/FortiSafe-Apps-Standalone.apk","notes":"New: caption format — 2-3 matching emojis at the end of the caption line only, then one blank line, then hashtags. Also: per-video schedule times and shared Pages picker. Install v2.1.7 manually one last time if you are still on 2.0.0; after that, updates are automatic.","version":"2.1.7","windowsUrl":"https://github.com/mohammademon-net/fortisafe-apps/releases/download/v2.1.7/FortiSafe-Apps-Standalone-Windows-Portable.zip"}
